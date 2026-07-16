@@ -1,8 +1,7 @@
 # AWS Highly Available Web Architecture with Terraform
 
 Terraform project to deploy a highly available and secure web infrastructure on AWS across two Availability Zones.
-![Uploading diagram-export-7-16-2026-4_20_24-PM.png…]()
-
+[Click here to view the photo](terra1/arch- dia.png)
 
 #Architecture consists of
 - Custom VPC (`10.0.0.0/16`)
